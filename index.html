@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Date Invite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="flowers"></div>
+
+  <main class="app">
+    <!-- FIRST SCREEN -->
+    <section class="card" id="ask-screen">
+      
+
+      <h1>亲爱的可儿</h1>
+      <h2>Date ?</h2>
+
+      <div class="button-area">
+        <button class="yes-btn" onclick="showScreen('activity-screen')">Yes</button>
+        <button class="no-btn" id="noBtn">No</button>
+      </div>
+
+      
+    </section>
+
+    <!-- MAIN 3 OPTIONS -->
+    <section class="card hidden" id="activity-screen">
+      <h2>What should we do?</h2>
+     
+
+      <div class="options three">
+        <button onclick="pickMainOption('Eat out', 'option-one-screen')">Eat out</button>
+        <button onclick="pickMainOption('Cafe', 'option-two-screen')">Cafe</button>
+        <button onclick="pickMainOption('Walk', 'option-three-screen')">Walk</button>
+      </div>
+    </section>
+
+    <!-- OPTION 1 SEPARATE UI -->
+    <section class="card hidden" id="option-one-screen">
+      <button class="back-btn" onclick="showScreen('activity-screen')">← back</button>
+
+      <h2>After that?</h2>
+    
+
+      <div class="options three">
+        <button onclick="pickSubOption('Karaoke')">Karaoke</button>
+        <button onclick="pickSubOption('Museum')">Museum</button>
+        <button onclick="pickSubOption('Cinema')">Cinema</button>
+      </div>
+    </section>
+
+    <!-- OPTION 2 SEPARATE UI -->
+    <section class="card hidden" id="option-two-screen">
+      <button class="back-btn" onclick="showScreen('activity-screen')">← back</button>
+
+      <h2>After that?</h2>
+  
+
+      <div class="options three">
+        <button onclick="pickSubOption('Karaoke')">Karaoke</button>
+        <button onclick="pickSubOption('Museum')">Museum</button>
+        <button onclick="pickSubOption('Cinema')">Cinema</button>
+      </div>
+    </section>
+
+    <!-- OPTION 3 SEPARATE UI -->
+    <section class="card hidden" id="option-three-screen">
+      <button class="back-btn" onclick="showScreen('activity-screen')">← back</button>
+
+      <h2>After that?</h2>
+  
+
+      <div class="options three">
+        <button onclick="pickSubOption('Karaoke')">Karaoke</button>
+        <button onclick="pickSubOption('Museum')">Museum</button>
+        <button onclick="pickSubOption('Cinema')">Cinema</button>
+      </div>
+    </section>
+
+    <!-- EXTRA QUESTION -->
+    <section class="card hidden" id="extra-question-screen">
+    
+      <p class="big-question">can I get a kiss ?</p>
+
+      <div class="two-buttons">
+        <button onclick="answerExtra('yes')">yes</button>
+        <button onclick="answerExtra('no')">no</button>
+      </div>
+    </section>
+
+<!-- ANSWER SCREEN -->
+<section class="card hidden" id="answer-screen">
+  <h2 id="answerText"></h2>
+  <button class="yes-btn" onclick="goToFinalScreen()">i luv you</button>
+</section>
+
+<!-- FINAL SCREEN -->
+<section class="card hidden" id="final-screen">
+
+
+  <h2>Gangbang Time !</h2>
+  <p id="finalPlan"></p>
+
+  <button class="restart-btn" onclick="restart()">restart</button>
+
+  <p class="final-note">
+    your choices will be sent to me so I can plan the date
+  </p>
+</section>
+  </main>
+
+ 
+
+  <script src="script.js"></script>
+</body>
+</html>
